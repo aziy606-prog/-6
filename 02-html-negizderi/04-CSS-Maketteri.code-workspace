@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../04-CSS-Maketteri"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "02-html-negizderi"
+	}
+}

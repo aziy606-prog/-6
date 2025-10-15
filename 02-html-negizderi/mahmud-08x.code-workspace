@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../mahmud"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "02-html-negizderi"
+	}
+}
